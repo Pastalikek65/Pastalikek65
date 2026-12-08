@@ -74,7 +74,7 @@ Drop-in native replacements for Python standard-ecosystem parsers built with `ab
 
 <!-- START:telemetry-summary -->
 <p align="center">
-  <sub><strong>32</strong> active source repos · <strong>566</strong> contributions (1y) · <strong>11</strong> merged upstream PRs · <strong>42</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-08</code></sub>
+  <sub><strong>32</strong> active source repos · <strong>712</strong> contributions (1y) · <strong>11</strong> merged upstream PRs · <strong>42</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-08</code></sub>
 </p>
 <!-- END:telemetry-summary -->
 
