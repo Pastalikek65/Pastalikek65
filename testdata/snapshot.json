@@ -1,0 +1,1560 @@
+{
+  "schema_version": "1.0",
+  "user": {
+    "login": "Pastalikek65",
+    "name": "Pastalikek65",
+    "bio": "Systems engineer building Rust/PyO3 accelerators, AI agent security/observability & zero-dep Go infra | Upstream: rclone, torrent, participle, freeCodeCamp",
+    "location": "",
+    "website_url": "",
+    "followers": 0
+  },
+  "contributions": {
+    "total_1y": 558,
+    "commits_1y": 438,
+    "prs_1y": 50,
+    "reviews_1y": 2,
+    "issues_1y": 14,
+    "weekly_cadence_12w": [
+      {
+        "week_start": "2026-09-20",
+        "count": 2
+      },
+      {
+        "week_start": "2026-09-27",
+        "count": 1
+      },
+      {
+        "week_start": "2026-10-04",
+        "count": 57
+      },
+      {
+        "week_start": "2026-10-11",
+        "count": 40
+      },
+      {
+        "week_start": "2026-10-18",
+        "count": 37
+      },
+      {
+        "week_start": "2026-10-25",
+        "count": 0
+      },
+      {
+        "week_start": "2026-11-01",
+        "count": 1
+      },
+      {
+        "week_start": "2026-11-08",
+        "count": 0
+      },
+      {
+        "week_start": "2026-11-15",
+        "count": 0
+      },
+      {
+        "week_start": "2026-11-22",
+        "count": 63
+      },
+      {
+        "week_start": "2026-11-29",
+        "count": 2
+      },
+      {
+        "week_start": "2026-12-06",
+        "count": 94
+      }
+    ],
+    "latest_active_date": "2026-12-08"
+  },
+  "repositories": [
+    {
+      "name": "agentwall",
+      "description": "Local-first AI coding agent \u0026 MCP security firewall, policy engine, zero-ReDoS redactor, OS sandbox wrapper \u0026 SHA-256 audit trail (Rust)",
+      "url": "https://github.com/Pastalikek65/agentwall",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "bytes": 1745004
+        }
+      ],
+      "latest_release": "v0.1.0",
+      "release_count": 1,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cursor",
+        "firewall",
+        "mcp",
+        "ratatui",
+        "rust",
+        "sandbox",
+        "security",
+        "sqlite",
+        "local-first",
+        "systems-programming"
+      ],
+      "pushed_at": "2026-12-07T22:37:10Z"
+    },
+    {
+      "name": "phoneoxide",
+      "description": "Fast, low-memory, zero-ReDoS phone number parser, validator \u0026 formatter in Rust (PyO3) — drop-in accelerator for Python's phonenumbers (Google libphonenumber v9.0.45).",
+      "url": "https://github.com/Pastalikek65/phoneoxide",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "bytes": 397729
+        },
+        {
+          "name": "Python",
+          "bytes": 106596
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "e164",
+        "libphonenumber",
+        "maturin",
+        "parser",
+        "performance",
+        "phonenumbers",
+        "pyo3",
+        "python",
+        "rayon",
+        "redos",
+        "rust"
+      ],
+      "pushed_at": "2026-12-07T20:48:20Z"
+    },
+    {
+      "name": "icaloxide",
+      "description": "Fast, low-memory RFC 5545 iCalendar parser, writer \u0026 O(1) RRULE engine in Rust (PyO3) — drop-in replacement for Python's icalendar \u0026 recurring-ical-events.",
+      "url": "https://github.com/Pastalikek65/icaloxide",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "bytes": 473439
+        },
+        {
+          "name": "Python",
+          "bytes": 459360
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "calendar",
+        "icalendar",
+        "ics",
+        "maturin",
+        "parser",
+        "performance",
+        "pyo3",
+        "python",
+        "rfc5545",
+        "rrule",
+        "rust"
+      ],
+      "pushed_at": "2026-12-07T19:48:05Z"
+    },
+    {
+      "name": "dateoxide",
+      "description": "Fast, low-memory multilingual natural-language date parser in Rust (PyO3) — drop-in accelerator for Python's dateparser across 205 languages with zero ReDoS.",
+      "url": "https://github.com/Pastalikek65/dateoxide",
+      "homepage_url": "https://pypi.org/project/dateoxide/",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "bytes": 548540
+        },
+        {
+          "name": "Python",
+          "bytes": 355820
+        }
+      ],
+      "latest_release": "v0.7.1",
+      "release_count": 3,
+      "topics": [
+        "dateparser",
+        "datetime",
+        "jalali",
+        "maturin",
+        "nlp",
+        "pyo3",
+        "python",
+        "rust",
+        "hijri",
+        "multilingual",
+        "parser",
+        "performance"
+      ],
+      "pushed_at": "2026-12-07T19:48:02Z"
+    },
+    {
+      "name": "glassbox",
+      "description": "Local-first AI Agent \u0026 LLM reverse proxy with interactive in-flight breakpoints, prompt cache-busting X-ray, stdio MCP interception, native OTLP collector \u0026 SQLite FTS5. Zero runtime deps.",
+      "url": "https://github.com/Pastalikek65/glassbox",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 1222185
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 32091
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1061
+        },
+        {
+          "name": "HTML",
+          "bytes": 899
+        },
+        {
+          "name": "CSS",
+          "bytes": 681
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 1,
+      "topics": [
+        "ai-agents",
+        "bun",
+        "debugger",
+        "devtools",
+        "evals",
+        "llm-observability",
+        "mcp",
+        "nodejs",
+        "opentelemetry",
+        "prompt-caching",
+        "reverse-proxy",
+        "sqlite",
+        "typescript",
+        "local-first",
+        "zero-dependencies"
+      ],
+      "pushed_at": "2026-12-07T07:00:36Z"
+    },
+    {
+      "name": "Pastalikek65",
+      "description": "Self-updating GitHub profile powered by a zero-dependency Go GraphQL telemetry \u0026 dual-theme SVG engine.",
+      "url": "https://github.com/Pastalikek65/Pastalikek65",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "",
+      "languages": [],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "github-actions",
+        "github-profile",
+        "go",
+        "portfolio",
+        "rust",
+        "svg",
+        "systems-programming",
+        "telemetry"
+      ],
+      "pushed_at": "2026-12-07T00:09:46Z"
+    },
+    {
+      "name": "goredis",
+      "description": "Zero-dependency Redis-compatible server \u0026 embeddable Go library (pkg/goredis) — RESP2/RESP3, Multi-DB, Streams, ACL, Pub/Sub, Replication, TLS \u0026 RDB/AOF.",
+      "url": "https://github.com/Pastalikek65/goredis",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 540223
+        },
+        {
+          "name": "Makefile",
+          "bytes": 516
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 491
+        }
+      ],
+      "latest_release": "v2.0.1",
+      "release_count": 1,
+      "topics": [
+        "concurrency",
+        "database",
+        "distributed-systems",
+        "from-scratch",
+        "go",
+        "golang",
+        "key-value-store",
+        "redis",
+        "resp-protocol",
+        "in-memory-database",
+        "resp3",
+        "systems-programming",
+        "zero-dependencies"
+      ],
+      "pushed_at": "2026-12-07T00:09:38Z"
+    },
+    {
+      "name": "zeminrisk",
+      "description": "Real-time seismic hazard, ShakeMap \u0026 GeoAI disaster response platform — Rust GMPE/MVT engine, FastAPI/GeoParquet, Sentinel-1A InSAR \u0026 offline Tauri desktop.",
+      "url": "https://github.com/Pastalikek65/zeminrisk",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1000483
+        },
+        {
+          "name": "Rust",
+          "bytes": 693370
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 673936
+        },
+        {
+          "name": "CSS",
+          "bytes": 21773
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 3578
+        },
+        {
+          "name": "Makefile",
+          "bytes": 1267
+        },
+        {
+          "name": "HTML",
+          "bytes": 986
+        }
+      ],
+      "latest_release": "v0.1.0",
+      "release_count": 1,
+      "topics": [
+        "disaster-management",
+        "earthquake",
+        "fastapi",
+        "geospatial",
+        "gis",
+        "postgis",
+        "remote-sensing",
+        "rust",
+        "shakemap",
+        "geoai",
+        "pyo3",
+        "tauri",
+        "geoparquet",
+        "python"
+      ],
+      "pushed_at": "2026-12-07T00:09:34Z"
+    },
+    {
+      "name": "arelbot",
+      "description": "A modular, production-oriented AI Telegram super bot with media, productivity, group tools, quotes, stickers, games and typed provider architecture.",
+      "url": "https://github.com/Pastalikek65/arelbot",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 7228057
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 3753
+        },
+        {
+          "name": "Shell",
+          "bytes": 3616
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 2251
+        },
+        {
+          "name": "HTML",
+          "bytes": 1435
+        },
+        {
+          "name": "Procfile",
+          "bytes": 23
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "ai",
+        "asyncio",
+        "automation",
+        "bot",
+        "games",
+        "python",
+        "rag",
+        "telegram-bot"
+      ],
+      "pushed_at": "2026-11-26T08:15:19Z"
+    },
+    {
+      "name": "passman",
+      "description": "Age-encrypted password manager for Termux — SQLite WAL, bubbletea TUI, 9M.",
+      "url": "https://github.com/Pastalikek65/passman",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 8922
+        },
+        {
+          "name": "Makefile",
+          "bytes": 398
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 1,
+      "topics": [
+        "age",
+        "go",
+        "password-manager",
+        "sqlite",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-11-19T21:05:42Z"
+    },
+    {
+      "name": "txs",
+      "description": "Termux Station — single-binary TUI dashboard for Termux (github, jobs, db, sys, files)",
+      "url": "https://github.com/Pastalikek65/txs",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 26975
+        },
+        {
+          "name": "Makefile",
+          "bytes": 449
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 1,
+      "topics": [
+        "bubbletea",
+        "dashboard",
+        "go",
+        "sqlite",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-11-19T11:14:25Z"
+    },
+    {
+      "name": "habit",
+      "description": "TUI habit tracker for Termux — SQLite WAL, streaks, 6.8M, offline.",
+      "url": "https://github.com/Pastalikek65/habit",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 8140
+        },
+        {
+          "name": "Makefile",
+          "bytes": 396
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 1,
+      "topics": [
+        "bubbletea",
+        "go",
+        "habit",
+        "sqlite",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-11-19T08:34:28Z"
+    },
+    {
+      "name": "sqlite-tui",
+      "description": "TUI viewer for SQLite — tables, rows, WAL size. No CGO, 8.5M, Termux-friendly.",
+      "url": "https://github.com/Pastalikek65/sqlite-tui",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 8212
+        }
+      ],
+      "latest_release": "v1.0.1",
+      "release_count": 2,
+      "topics": [
+        "bubbletea",
+        "go",
+        "sqlite",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-11-19T06:14:06Z"
+    },
+    {
+      "name": "dotman",
+      "description": "Dotfiles manager for Termux — git sync, TUI, 5M.",
+      "url": "https://github.com/Pastalikek65/dotman",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 5976
+        },
+        {
+          "name": "Makefile",
+          "bytes": 397
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 1,
+      "topics": [
+        "dotfiles",
+        "git",
+        "go",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-11-19T01:24:09Z"
+    },
+    {
+      "name": "gh-starview",
+      "description": "TUI for GitHub repo metrics — gh CLI extension with offline SQLite cache, Termux-friendly",
+      "url": "https://github.com/Pastalikek65/gh-starview",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 38670
+        },
+        {
+          "name": "Makefile",
+          "bytes": 918
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 5,
+      "topics": [
+        "bubbletea",
+        "cli",
+        "gh-extension",
+        "github",
+        "go",
+        "sqlite",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-11-17T18:05:52Z"
+    },
+    {
+      "name": "bugpack",
+      "description": "Inspect and redact HAR, logs and screenshots locally, then share a reviewed bug report ZIP. No uploads or accounts.",
+      "url": "https://github.com/Pastalikek65/bugpack",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 264496
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 194105
+        },
+        {
+          "name": "CSS",
+          "bytes": 24596
+        },
+        {
+          "name": "Python",
+          "bytes": 3591
+        },
+        {
+          "name": "HTML",
+          "bytes": 642
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 3,
+      "topics": [
+        "bug-reporting",
+        "debugging",
+        "har",
+        "local-first",
+        "privacy",
+        "redaction",
+        "screenshots",
+        "self-hosted",
+        "typescript"
+      ],
+      "pushed_at": "2026-10-20T22:55:48Z"
+    },
+    {
+      "name": "gitguard-core",
+      "description": "Zero-dependency secret scanner in Go detecting API keys, tokens, and private keys across working trees, git history, and pre-commit hooks.",
+      "url": "https://github.com/Pastalikek65/gitguard-core",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 69279
+        },
+        {
+          "name": "Makefile",
+          "bytes": 991
+        },
+        {
+          "name": "Shell",
+          "bytes": 780
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "cli",
+        "devsecops",
+        "git",
+        "go",
+        "golang",
+        "secret-scanner",
+        "security"
+      ],
+      "pushed_at": "2026-10-20T21:38:40Z"
+    },
+    {
+      "name": "archivebridge",
+      "description": "Preserve original photos, sidecars, dates and album relationships from multipart Google Photos Takeout exports. Local Windows/Linux CLI and viewer.",
+      "url": "https://github.com/Pastalikek65/archivebridge",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 460691
+        },
+        {
+          "name": "Python",
+          "bytes": 445758
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 26680
+        },
+        {
+          "name": "HTML",
+          "bytes": 2757
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 3,
+      "topics": [
+        "data-migration",
+        "golang",
+        "google-photos",
+        "local-first",
+        "open-source",
+        "photo-backup",
+        "privacy",
+        "takeout"
+      ],
+      "pushed_at": "2026-10-09T22:38:01Z"
+    },
+    {
+      "name": "docdiff-studio",
+      "description": "Compare PDF revisions locally with text changes, visual differences and self-contained reports. No uploads or account required.",
+      "url": "https://github.com/Pastalikek65/docdiff-studio",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 414117
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 95789
+        },
+        {
+          "name": "CSS",
+          "bytes": 29507
+        },
+        {
+          "name": "HTML",
+          "bytes": 965
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 3,
+      "topics": [
+        "diff",
+        "document-comparison",
+        "electron",
+        "local-first",
+        "pdf",
+        "privacy",
+        "typescript"
+      ],
+      "pushed_at": "2026-10-09T06:31:26Z"
+    },
+    {
+      "name": "rehearse",
+      "description": "Rehearse self-hosted upgrades from backups, compare retained data, and verify clean old-version recovery. Local Go CLI.",
+      "url": "https://github.com/Pastalikek65/rehearse",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 820826
+        },
+        {
+          "name": "Python",
+          "bytes": 28025
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 3,
+      "topics": [
+        "backup",
+        "cli",
+        "disaster-recovery",
+        "docker",
+        "go",
+        "miniflux",
+        "postgresql",
+        "self-hosted",
+        "upgrade"
+      ],
+      "pushed_at": "2026-10-09T01:47:23Z"
+    },
+    {
+      "name": "demoforge",
+      "description": "Record browser workflows, replay them, and create real video demos and step-by-step guides locally. No accounts or paid APIs.",
+      "url": "https://github.com/Pastalikek65/demoforge",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 370496
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 132997
+        },
+        {
+          "name": "CSS",
+          "bytes": 30857
+        },
+        {
+          "name": "HTML",
+          "bytes": 621
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 2,
+      "topics": [
+        "browser-automation",
+        "demo",
+        "documentation",
+        "electron",
+        "local-first",
+        "open-source",
+        "playwright",
+        "screen-recorder",
+        "typescript",
+        "video"
+      ],
+      "pushed_at": "2026-10-08T19:50:44Z"
+    },
+    {
+      "name": "termuxkit",
+      "description": "Shared plumbing for the Termux tools: XDG paths, safe SQLite opens, token-leak guards, build-derived versions and a list model that keeps the cursor on screen.",
+      "url": "https://github.com/Pastalikek65/termuxkit",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 40363
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "cli",
+        "go",
+        "golang",
+        "library",
+        "sqlite",
+        "termux",
+        "tui",
+        "xdg"
+      ],
+      "pushed_at": "2026-09-25T19:06:13Z"
+    },
+    {
+      "name": "logcat-viewer",
+      "description": "TUI viewer for Android logcat — Termux, 4.9M, no CGO.",
+      "url": "https://github.com/Pastalikek65/logcat-viewer",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 2150
+        },
+        {
+          "name": "Makefile",
+          "bytes": 296
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 1,
+      "topics": [
+        "android",
+        "go",
+        "logcat",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-09-06T13:52:30Z"
+    },
+    {
+      "name": "termux-portfolio",
+      "description": "Portfolio for Pastalikek65 — built on Termux, no build step, single HTML + Tailwind CDN, fetches GitHub repos client-side",
+      "url": "https://github.com/Pastalikek65/termux-portfolio",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": true,
+      "primary_language": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "bytes": 3159
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 2523
+        },
+        {
+          "name": "CSS",
+          "bytes": 148
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "github-pages",
+        "javascript",
+        "portfolio",
+        "tailwind",
+        "termux"
+      ],
+      "pushed_at": "2026-08-30T10:28:12Z"
+    },
+    {
+      "name": "pytermq",
+      "description": "Ultra-light Termux job queue — SQLite WAL, no daemon, 30MB RAM. Push, worker, retry, ntfy/Telegram.",
+      "url": "https://github.com/Pastalikek65/pytermq",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": true,
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 9318
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "android",
+        "jobs",
+        "python",
+        "queue",
+        "sqlite",
+        "termux"
+      ],
+      "pushed_at": "2026-08-30T10:28:10Z"
+    },
+    {
+      "name": "ceparsiv",
+      "description": "Personal knowledge archive for notes, bookmarks and snippets. Runs on a phone: FastAPI + SQLite WAL + HTMX, built for Termux/proot Ubuntu.",
+      "url": "https://github.com/Pastalikek65/ceparsiv",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": true,
+      "primary_language": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 181145
+        },
+        {
+          "name": "HTML",
+          "bytes": 37368
+        },
+        {
+          "name": "CSS",
+          "bytes": 15804
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 7364
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "fastapi",
+        "htmx",
+        "personal-knowledge",
+        "self-hosted",
+        "sqlite",
+        "termux"
+      ],
+      "pushed_at": "2026-08-18T15:18:05Z"
+    },
+    {
+      "name": "docforge",
+      "description": "Single-binary markdown docs server: GFM rendering, auto sidebar, client-side search, live reload over WebSockets",
+      "url": "https://github.com/Pastalikek65/docforge",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 71081
+        },
+        {
+          "name": "CSS",
+          "bytes": 7264
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 5615
+        },
+        {
+          "name": "Makefile",
+          "bytes": 784
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "documentation",
+        "go",
+        "goldmark",
+        "live-reload",
+        "markdown",
+        "self-hosted",
+        "static-binary",
+        "docs-server"
+      ],
+      "pushed_at": "2026-08-17T18:30:34Z"
+    },
+    {
+      "name": "gotxt",
+      "description": "Minimal terminal text editor in Go (tcell)",
+      "url": "https://github.com/Pastalikek65/gotxt",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": true,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 16703
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "cli",
+        "go",
+        "golang",
+        "tcell",
+        "terminal",
+        "text-editor",
+        "tui"
+      ],
+      "pushed_at": "2026-08-14T13:25:42Z"
+    },
+    {
+      "name": "edgewasm-runtime",
+      "description": "Resource-bounded WebAssembly module runtime built in Rust with Wasmtime, isolation limits, and caching.",
+      "url": "https://github.com/Pastalikek65/edgewasm-runtime",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Rust",
+      "languages": [
+        {
+          "name": "Rust",
+          "bytes": 213833
+        },
+        {
+          "name": "Makefile",
+          "bytes": 6005
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 1606
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "runtime",
+        "rust",
+        "systems",
+        "wasm",
+        "wasmtime",
+        "webassembly",
+        "edge-computing",
+        "sandbox",
+        "systems-programming"
+      ],
+      "pushed_at": "2026-08-13T14:19:47Z"
+    },
+    {
+      "name": "sqlite-backups",
+      "description": "Consistent hot-backups of live SQLite databases: official Online Backup API, LZ4/gzip compression, cron + retention, local/S3 storage, systemd + PRoot deployment",
+      "url": "https://github.com/Pastalikek65/sqlite-backups",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 104351
+        },
+        {
+          "name": "Shell",
+          "bytes": 8043
+        },
+        {
+          "name": "Makefile",
+          "bytes": 2853
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "backup",
+        "daemon",
+        "go",
+        "golang",
+        "linux",
+        "lz4",
+        "s3",
+        "self-hosted",
+        "sqlite"
+      ],
+      "pushed_at": "2026-08-12T17:27:16Z"
+    },
+    {
+      "name": "cronping",
+      "description": "Tiny low-memory cron daemon for Linux that pushes Telegram/Discord/ntfy/generic webhook alerts when a scheduled job fails, with a durable retry queue and clean shutdown.",
+      "url": "https://github.com/Pastalikek65/cronping",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 64711
+        },
+        {
+          "name": "Makefile",
+          "bytes": 786
+        }
+      ],
+      "latest_release": "v1.0.0",
+      "release_count": 1,
+      "topics": [
+        "alerts",
+        "cron",
+        "daemon",
+        "discord",
+        "go",
+        "go1",
+        "ntfy",
+        "scheduler",
+        "telegram",
+        "webhook"
+      ],
+      "pushed_at": "2026-08-12T15:22:32Z"
+    },
+    {
+      "name": "provision",
+      "description": "minimax — interaktif, modüler, distrodan bağımsız sistem kurulum otomasyonu (Bash + TUI).",
+      "url": "https://github.com/Pastalikek65/provision",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": true,
+      "primary_language": "Shell",
+      "languages": [
+        {
+          "name": "Shell",
+          "bytes": 84023
+        }
+      ],
+      "latest_release": "v1.2.0",
+      "release_count": 4,
+      "topics": [
+        "automation",
+        "bash",
+        "dotfiles",
+        "linux",
+        "macos",
+        "provisioning",
+        "shell",
+        "termux",
+        "tui"
+      ],
+      "pushed_at": "2026-08-10T16:21:13Z"
+    },
+    {
+      "name": "mae",
+      "description": "Mock API Engine — single-binary, dependency-free REST mock server (C++17, epoll, SQLite, JSON/YAML config, hot-reload)",
+      "url": "https://github.com/Pastalikek65/mae",
+      "homepage_url": "",
+      "stars": 1,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "C++",
+      "languages": [
+        {
+          "name": "C++",
+          "bytes": 118589
+        },
+        {
+          "name": "Shell",
+          "bytes": 9776
+        },
+        {
+          "name": "CMake",
+          "bytes": 2877
+        }
+      ],
+      "latest_release": "v0.1.0",
+      "release_count": 1,
+      "topics": [
+        "cli",
+        "cpp",
+        "cpp17",
+        "epoll",
+        "mock-server",
+        "rest-api",
+        "sqlite",
+        "systems-programming",
+        "zero-dependencies"
+      ],
+      "pushed_at": "2026-08-10T14:49:21Z"
+    },
+    {
+      "name": "termtunnel",
+      "description": "P2P TCP/HTTP tunnel over WebRTC with Noise E2E encryption — an ngrok alternative for Termux",
+      "url": "https://github.com/Pastalikek65/termtunnel",
+      "homepage_url": "",
+      "stars": 1,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 96237
+        },
+        {
+          "name": "Makefile",
+          "bytes": 1780
+        }
+      ],
+      "latest_release": "v0.1.0",
+      "release_count": 1,
+      "topics": [
+        "e2ee",
+        "go",
+        "golang",
+        "networking",
+        "ngrok-alternative",
+        "noise-protocol",
+        "p2p",
+        "termux",
+        "tunnel",
+        "webrtc"
+      ],
+      "pushed_at": "2026-08-10T07:56:23Z"
+    },
+    {
+      "name": "gotorrent",
+      "description": "BitTorrent client written from scratch in Go — bencode, HTTP tracker (with BEP 12 failover), peer wire protocol, verified piece download, resume. Zero external dependencies.",
+      "url": "https://github.com/Pastalikek65/gotorrent",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 126301
+        },
+        {
+          "name": "Shell",
+          "bytes": 1562
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "bencode",
+        "bittorrent",
+        "cli",
+        "concurrency",
+        "downloader",
+        "go",
+        "networking",
+        "p2p",
+        "peer-to-peer",
+        "torrents"
+      ],
+      "pushed_at": "2026-08-09T20:42:41Z"
+    },
+    {
+      "name": "file-organizer-cli",
+      "description": "A professional Node.js CLI that analyzes files by type, date and size, then moves/copies them into automatically categorized folders with a colored summary table. Built with TypeScript, commander, chalk and Node streams.",
+      "url": "https://github.com/Pastalikek65/file-organizer-cli",
+      "homepage_url": "",
+      "stars": 1,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 52935
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 7543
+        }
+      ],
+      "latest_release": "file-organizer-cli-v1.1.1",
+      "release_count": 3,
+      "topics": [
+        "automation",
+        "chalk",
+        "cli",
+        "command-line",
+        "commander",
+        "file-organization",
+        "file-sorter",
+        "nodejs",
+        "organizer",
+        "typescript"
+      ],
+      "pushed_at": "2026-08-09T19:20:24Z"
+    },
+    {
+      "name": "memforge",
+      "description": "Process memory analysis, ELF symbol resolution, and memory-hygiene toolkit for Linux (x86-64 / AArch64, C++20).",
+      "url": "https://github.com/Pastalikek65/memforge",
+      "homepage_url": "",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "C++",
+      "languages": [
+        {
+          "name": "C++",
+          "bytes": 109616
+        },
+        {
+          "name": "CMake",
+          "bytes": 6743
+        },
+        {
+          "name": "Assembly",
+          "bytes": 5540
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "cpp",
+        "cpp20",
+        "elf",
+        "linux",
+        "memory",
+        "systems-programming"
+      ],
+      "pushed_at": "2026-08-09T18:37:48Z"
+    },
+    {
+      "name": "visual-flow",
+      "description": "Node-based dataflow graph editor built with React, TypeScript, and a Rust/WebAssembly compute engine in a Web Worker.",
+      "url": "https://github.com/Pastalikek65/visual-flow",
+      "homepage_url": "https://pastalikek65.github.io/visual-flow/",
+      "stars": 0,
+      "forks": 0,
+      "is_archived": false,
+      "primary_language": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 85790
+        },
+        {
+          "name": "Rust",
+          "bytes": 58527
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 18413
+        },
+        {
+          "name": "CSS",
+          "bytes": 9695
+        },
+        {
+          "name": "Shell",
+          "bytes": 1809
+        },
+        {
+          "name": "HTML",
+          "bytes": 888
+        }
+      ],
+      "latest_release": "",
+      "release_count": 0,
+      "topics": [
+        "dataflow",
+        "node-editor",
+        "react",
+        "rust",
+        "typescript",
+        "wasm",
+        "webassembly"
+      ],
+      "pushed_at": "2026-08-08T21:37:04Z"
+    }
+  ],
+  "upstream_prs": {
+    "total_merged": 11,
+    "items": [
+      {
+        "repo_with_owner": "anacrolix/torrent",
+        "repo_url": "https://github.com/anacrolix/torrent",
+        "repo_stars": 6145,
+        "number": 1080,
+        "title": "add test pinning TrackerDialContext use for http announces",
+        "url": "https://github.com/anacrolix/torrent/pull/1080",
+        "merged_at": "2026-08-23T12:55:06Z"
+      },
+      {
+        "repo_with_owner": "anacrolix/torrent",
+        "repo_url": "https://github.com/anacrolix/torrent",
+        "repo_stars": 6145,
+        "number": 1079,
+        "title": "announce dispatcher: don't record announce keys that couldn't be created",
+        "url": "https://github.com/anacrolix/torrent/pull/1079",
+        "merged_at": "2026-08-23T12:58:49Z"
+      },
+      {
+        "repo_with_owner": "anacrolix/torrent",
+        "repo_url": "https://github.com/anacrolix/torrent",
+        "repo_stars": 6145,
+        "number": 1078,
+        "title": "peer-conn-msg-writer: install wakeup channel before filling the buffer",
+        "url": "https://github.com/anacrolix/torrent/pull/1078",
+        "merged_at": "2026-08-23T06:46:01Z"
+      },
+      {
+        "repo_with_owner": "freeCodeCamp/freeCodeCamp",
+        "repo_url": "https://github.com/freeCodeCamp/freeCodeCamp",
+        "repo_stars": 460045,
+        "number": 69530,
+        "title": "fix: improve wording in the keyboard and mouse lesson",
+        "url": "https://github.com/freeCodeCamp/freeCodeCamp/pull/69530",
+        "merged_at": "2026-08-13T21:17:34Z"
+      },
+      {
+        "repo_with_owner": "rclone/rclone",
+        "repo_url": "https://github.com/rclone/rclone",
+        "repo_stars": 61610,
+        "number": 9763,
+        "title": "config: redact env var config values in logs",
+        "url": "https://github.com/rclone/rclone/pull/9763",
+        "merged_at": "2026-08-13T18:10:41Z"
+      },
+      {
+        "repo_with_owner": "alecthomas/participle",
+        "repo_url": "https://github.com/alecthomas/participle",
+        "repo_stars": 3906,
+        "number": 465,
+        "title": "fix(ebnf): emit token references for parseable/custom productions so railroad diagrams render",
+        "url": "https://github.com/alecthomas/participle/pull/465",
+        "merged_at": "2026-10-02T00:23:50Z"
+      },
+      {
+        "repo_with_owner": "alecthomas/participle",
+        "repo_url": "https://github.com/alecthomas/participle",
+        "repo_stars": 3906,
+        "number": 463,
+        "title": "fix: include token type in unexpected token error messages",
+        "url": "https://github.com/alecthomas/participle/pull/463",
+        "merged_at": "2026-08-22T23:52:09Z"
+      },
+      {
+        "repo_with_owner": "caarlos0/env",
+        "repo_url": "https://github.com/caarlos0/env",
+        "repo_stars": 6365,
+        "number": 432,
+        "title": "docs: document that an empty env var falls back to envDefault",
+        "url": "https://github.com/caarlos0/env/pull/432",
+        "merged_at": "2026-09-04T00:59:11Z"
+      },
+      {
+        "repo_with_owner": "caarlos0/env",
+        "repo_url": "https://github.com/caarlos0/env",
+        "repo_stars": 6365,
+        "number": 431,
+        "title": "fix: doubled word in godoc comment",
+        "url": "https://github.com/caarlos0/env/pull/431",
+        "merged_at": "2026-09-04T00:59:31Z"
+      },
+      {
+        "repo_with_owner": "anacrolix/torrent",
+        "repo_url": "https://github.com/anacrolix/torrent",
+        "repo_stars": 6145,
+        "number": 1076,
+        "title": "tracker-announcer: release dropped torrents held by pending announce updates",
+        "url": "https://github.com/anacrolix/torrent/pull/1076",
+        "merged_at": "2026-08-18T00:43:10Z"
+      },
+      {
+        "repo_with_owner": "anacrolix/torrent",
+        "repo_url": "https://github.com/anacrolix/torrent",
+        "repo_stars": 6145,
+        "number": 1075,
+        "title": "dialer: add SOCKS5 proxy support for peer connections",
+        "url": "https://github.com/anacrolix/torrent/pull/1075",
+        "merged_at": "2026-08-31T08:45:53Z"
+      }
+    ]
+  }
+}

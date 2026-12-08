@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="220" viewBox="0 0 850 220" role="img" aria-labelledby="title desc">
+  <title id="title">Pastalikek65 — Systems Programming Engineer</title>
+  <desc id="desc">Live engineering profile for Pastalikek65: 32 public source repositories, 558 contributions in the last year, 11 merged upstream open-source pull requests, and 21 active systems updated in the last 90 days.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FA"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="848" height="218" rx="11.5"/>
+    </clipPath>
+    <pattern id="gridPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E6EDF5" stroke-width="0.6" stroke-opacity="0.80"/>
+      <circle cx="0" cy="0" r="0.85" fill="#CBD8E6" fill-opacity="0.85"/>
+    </pattern>
+    <clipPath id="specHeaderClip">
+      <rect x="548.5" y="44.5" width="273" height="91" rx="7.5"/>
+    </clipPath>
+  </defs>
+  <style>
+    .hero-name { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; font-weight: 700; letter-spacing: -0.4px; fill: #0F172A; }
+    .hero-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12.5px; font-weight: 500; fill: #334155; }
+    .sys-hdr { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; fill: #0F172A; }
+    .sys-meta { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9px; font-weight: 500; letter-spacing: 0.7px; fill: #64748B; }
+    .pill-txt { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9.5px; font-weight: 600; fill: #0F172A; }
+    .spec-hdr { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9px; font-weight: 700; letter-spacing: 1px; fill: #64748B; }
+    .spec-badge { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8.5px; font-weight: 700; letter-spacing: 0.9px; fill: #059669; }
+    .spec-k { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9px; font-weight: 600; letter-spacing: 0.6px; fill: #64748B; }
+    .spec-v { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9.5px; font-weight: 500; fill: #0F172A; }
+    .spec-state { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 0.4px; fill: #059669; }
+    .tile-lbl { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8.5px; font-weight: 700; letter-spacing: 0.85px; fill: #64748B; }
+    .tile-val { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 16.5px; font-weight: 700; letter-spacing: -0.3px; fill: #0F172A; }
+    .tile-sub { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8.5px; font-weight: 500; fill: #64748B; }
+    @keyframes pulseHalo {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.42; }
+    }
+    @keyframes cursorBlink {
+      0%, 49% { opacity: 0.95; }
+      50%, 100% { opacity: 0.12; }
+    }
+    .pulse-halo { animation: pulseHalo 2.8s ease-in-out infinite; }
+    .cursor { animation: cursorBlink 1.15s steps(1, end) infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-halo, .cursor { animation: none; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="849" height="219" rx="12" fill="url(#bgGrad)"/>
+  <g clip-path="url(#frameClip)">
+    <rect x="0" y="0" width="850" height="220" fill="url(#gridPattern)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="219" rx="12" fill="none" stroke="#CFDCE8" stroke-width="1"/>
+  <g fill="none" stroke="#94A3B8" stroke-width="1" stroke-linecap="square" opacity="0.85">
+    <path d="M10 18 V10 H18"/>
+    <path d="M832 10 H840 V18"/>
+    <path d="M10 202 V210 H18"/>
+    <path d="M832 210 H840 V202"/>
+  </g>
+  <g clip-path="url(#frameClip)">
+    <rect x="24" y="0.5" width="108" height="2.5" fill="#C25624"/>
+    <rect x="136" y="0.5" width="68" height="2.5" fill="#0284C7"/>
+    <rect x="208" y="0.5" width="40" height="2.5" fill="#059669"/>
+    <rect x="252" y="0.5" width="28" height="2.5" fill="#4F46E5"/>
+  </g>
+  <circle cx="33" cy="27" r="6" fill="#059669" class="pulse-halo"/>
+  <circle cx="33" cy="27" r="2.6" fill="#059669"/>
+  <text x="45" y="30.5" class="sys-hdr">SYS.PROFILE // PASTALIKEK65</text>
+  <text x="822" y="30.5" text-anchor="end" class="sys-meta">ZERO-DEP GO TELEMETRY · REV 2026-12-08</text>
+  <text x="28" y="75" class="hero-name">Pastalikek65</text>
+  <text x="28" y="98" class="hero-sub">Systems Programming Engineer · Rust · Go · PyO3 · AI Agent Infra</text>
+  <rect x="28" y="112" width="108" height="22" rx="4" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <circle cx="38" cy="123" r="2.7" fill="#C25624"/>
+  <text x="47" y="126.5" class="pill-txt">Rust + PyO3</text>
+  <rect x="144" y="112" width="108" height="22" rx="4" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <circle cx="154" cy="123" r="2.7" fill="#0284C7"/>
+  <text x="163" y="126.5" class="pill-txt">Zero-Dep Go</text>
+  <rect x="260" y="112" width="122" height="22" rx="4" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <circle cx="270" cy="123" r="2.7" fill="#059669"/>
+  <text x="279" y="126.5" class="pill-txt">AI Agent Infra</text>
+  <rect x="390" y="112" width="116" height="22" rx="4" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <circle cx="400" cy="123" r="2.7" fill="#4F46E5"/>
+  <text x="409" y="126.5" class="pill-txt">GeoAI &amp; Edge</text>
+  <rect x="548" y="44" width="274" height="92" rx="8" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <g clip-path="url(#specHeaderClip)">
+    <rect x="548" y="44" width="274" height="20" fill="#EEF3F8"/>
+  </g>
+  <line x1="548.5" y1="64" x2="821.5" y2="64" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="558" y="57" class="spec-hdr">KERNEL.SPEC</text>
+  <text x="812" y="57" text-anchor="end" class="spec-badge">LOCAL-FIRST</text>
+  <text x="558" y="78" class="spec-k">STACK</text>
+  <text x="610" y="78" class="spec-v">Rust · Go · C++ · TS · Py</text>
+  <text x="558" y="92" class="spec-k">MODEL</text>
+  <text x="610" y="92" class="spec-v">Zero-Dep · Zero-ReDoS</text>
+  <text x="558" y="106" class="spec-k">FOCUS</text>
+  <text x="610" y="106" class="spec-v">MCP Security · Accelerators</text>
+  <text x="558" y="120" class="spec-k">STATE</text>
+  <text x="610" y="120" class="spec-state">ACTIVE // BUILDING</text>
+  <rect x="806" y="111.5" width="6" height="9.5" rx="1" fill="#059669" class="cursor"/>
+  <line x1="28" y1="146" x2="822" y2="146" stroke="#E2E8F0" stroke-width="1"/>
+  <rect x="28" y="156" width="191" height="48" rx="7" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <rect x="29" y="164" width="3" height="32" rx="1.5" fill="#C25624"/>
+  <text x="42" y="172" class="tile-lbl">SOURCE REPOS</text>
+  <text x="42" y="195" class="tile-val">32</text>
+  <text x="208" y="194" text-anchor="end" class="tile-sub">active non-fork</text>
+  <rect x="229" y="156" width="191" height="48" rx="7" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <rect x="230" y="164" width="3" height="32" rx="1.5" fill="#0284C7"/>
+  <text x="243" y="172" class="tile-lbl">CONTRIBUTIONS (1Y)</text>
+  <text x="243" y="195" class="tile-val">558</text>
+  <text x="409" y="194" text-anchor="end" class="tile-sub">438 commits</text>
+  <rect x="430" y="156" width="191" height="48" rx="7" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <rect x="431" y="164" width="3" height="32" rx="1.5" fill="#059669"/>
+  <text x="444" y="172" class="tile-lbl">UPSTREAM OSS PRS</text>
+  <text x="444" y="195" class="tile-val">11</text>
+  <text x="610" y="194" text-anchor="end" class="tile-sub">5 upstream repos</text>
+  <rect x="631" y="156" width="191" height="48" rx="7" fill="#FFFFFF" stroke="#CFDCE8" stroke-width="1"/>
+  <rect x="632" y="164" width="3" height="32" rx="1.5" fill="#4F46E5"/>
+  <text x="645" y="172" class="tile-lbl">ACTIVE SYSTEMS</text>
+  <text x="645" y="195" class="tile-val">21</text>
+  <text x="811" y="194" text-anchor="end" class="tile-sub">pushed 90d</text>
+</svg>

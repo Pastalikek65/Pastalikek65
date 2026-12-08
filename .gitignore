@@ -1,0 +1,15 @@
+# Compiled binaries and test artifacts
+/profilegen
+/profilegen.exe
+*.exe
+*.test
+*.out
+coverage.out
+
+# Local environment secrets (never commit tokens)
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db

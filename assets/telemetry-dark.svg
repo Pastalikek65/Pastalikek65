@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="260" viewBox="0 0 850 260" role="img" aria-labelledby="title desc">
+  <title id="title">Pastalikek65 — Engineering Telemetry</title>
+  <desc id="desc">Byte-weighted programming language distribution (19.2 MB across 32 non-fork public source repositories) and 12-week contribution cadence (peak 94/week, average 24.8/week) with 11 merged upstream PRs and 39 GitHub releases.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E141B"/>
+      <stop offset="100%" stop-color="#0A0E13"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="848" height="258" rx="11.5"/>
+    </clipPath>
+    <pattern id="gridPattern" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#182230" stroke-width="0.6" stroke-opacity="0.55"/>
+      <circle cx="0" cy="0" r="0.85" fill="#263549" fill-opacity="0.70"/>
+    </pattern>
+    <clipPath id="langBarClip">
+      <rect x="24" y="67" width="385" height="11" rx="4"/>
+    </clipPath>
+    <linearGradient id="cadenceAreaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.01"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sys-hdr { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.3px; fill: #ECF2F8; }
+    .sys-meta { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8.5px; font-weight: 500; letter-spacing: 0.7px; fill: #6B7F96; }
+    .panel-hdr { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; font-weight: 700; letter-spacing: 1.1px; fill: #ECF2F8; }
+    .panel-meta { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8.5px; font-weight: 500; letter-spacing: 0.4px; fill: #6B7F96; }
+    .lang-name { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10.5px; font-weight: 700; fill: #ECF2F8; }
+    .lang-pct { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10.5px; font-weight: 700; fill: #ECF2F8; }
+    .lang-bytes { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9px; font-weight: 500; fill: #6B7F96; }
+    .stack-lbl { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8.5px; font-weight: 700; letter-spacing: 0.6px; fill: #6B7F96; }
+    .stack-val { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 9px; font-weight: 500; fill: #9FB0C3; }
+    .axis-txt { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8px; font-weight: 500; letter-spacing: 0.3px; fill: #6B7F96; }
+    .kpi-lbl { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 8.5px; font-weight: 700; letter-spacing: 0.75px; fill: #6B7F96; }
+    .kpi-val { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 14px; font-weight: 700; letter-spacing: -0.2px; }
+    .empty-msg { font-family: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 10px; font-weight: 500; fill: #6B7F96; }
+    @keyframes pulseHalo {
+      0%, 100% { opacity: 0.14; }
+      50% { opacity: 0.44; }
+    }
+    .pulse-halo { animation: pulseHalo 2.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse-halo { animation: none; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="849" height="259" rx="12" fill="url(#bgGrad)"/>
+  <g clip-path="url(#frameClip)">
+    <rect x="0" y="0" width="850" height="260" fill="url(#gridPattern)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="259" rx="12" fill="none" stroke="#233042" stroke-width="1"/>
+  <g fill="none" stroke="#3B4F6B" stroke-width="1" stroke-linecap="square" opacity="0.85">
+    <path d="M10 18 V10 H18"/>
+    <path d="M832 10 H840 V18"/>
+    <path d="M10 242 V250 H18"/>
+    <path d="M832 250 H840 V242"/>
+  </g>
+  <rect x="24" y="13" width="8" height="8" rx="1.5" fill="#38BDF8"/>
+  <text x="38" y="20.5" class="sys-hdr">SYS // ENGINEERING.TELEMETRY</text>
+  <text x="826" y="20.5" text-anchor="end" class="sys-meta">LIVE GITHUB GRAPHQL · NON-FORK PUBLIC SOURCE</text>
+  <line x1="24" y1="34" x2="826" y2="34" stroke="#1B2635" stroke-width="1"/>
+  <line x1="425" y1="44" x2="425" y2="246" stroke="#1B2635" stroke-width="1"/>
+  <text x="24" y="56" class="panel-hdr">CODE LANGUAGE MIX</text>
+  <text x="409" y="56" text-anchor="end" class="panel-meta">19.2 MB · 32 REPOS</text>
+  <rect x="24" y="67" width="385" height="11" rx="4" fill="#161F2C"/>
+  <g clip-path="url(#langBarClip)">
+    <rect x="24" y="67" width="182.82" height="11" fill="#D4A74A"/>
+    <rect x="208.32" y="67" width="77.58" height="11" fill="#E07A47"/>
+    <rect x="287.4" y="67" width="57.54" height="11" fill="#818CF8"/>
+    <rect x="346.44" y="67" width="46.23" height="11" fill="#38BDF8"/>
+    <rect x="394.17" y="67" width="8.37" height="11" fill="#2DD4BF"/>
+    <rect x="404.04" y="67" width="4.96" height="11" fill="#64748B"/>
+  </g>
+  <circle cx="30" cy="96.5" r="3.4" fill="#D4A74A"/>
+  <text x="42" y="100" class="lang-name">Python</text>
+  <rect x="138" y="93.5" width="140" height="6" rx="3" fill="#161F2C"/>
+  <rect x="138" y="93.5" width="67.03" height="6" rx="3" fill="#D4A74A"/>
+  <text x="338" y="100" text-anchor="end" class="lang-pct">47.9%</text>
+  <text x="409" y="100" text-anchor="end" class="lang-bytes">9.18 MB</text>
+  <circle cx="30" cy="118" r="3.4" fill="#E07A47"/>
+  <text x="42" y="121.5" class="lang-name">Rust</text>
+  <rect x="138" y="115" width="140" height="6" rx="3" fill="#161F2C"/>
+  <rect x="138" y="115" width="28.75" height="6" rx="3" fill="#E07A47"/>
+  <text x="338" y="121.5" text-anchor="end" class="lang-pct">20.5%</text>
+  <text x="409" y="121.5" text-anchor="end" class="lang-bytes">3.94 MB</text>
+  <circle cx="30" cy="139.5" r="3.4" fill="#818CF8"/>
+  <text x="42" y="143" class="lang-name">TypeScript</text>
+  <rect x="138" y="136.5" width="140" height="6" rx="3" fill="#161F2C"/>
+  <rect x="138" y="136.5" width="21.47" height="6" rx="3" fill="#818CF8"/>
+  <text x="338" y="143" text-anchor="end" class="lang-pct">15.3%</text>
+  <text x="409" y="143" text-anchor="end" class="lang-bytes">2.94 MB</text>
+  <circle cx="30" cy="161" r="3.4" fill="#38BDF8"/>
+  <text x="42" y="164.5" class="lang-name">Go</text>
+  <rect x="138" y="158" width="140" height="6" rx="3" fill="#161F2C"/>
+  <rect x="138" y="158" width="17.36" height="6" rx="3" fill="#38BDF8"/>
+  <text x="338" y="164.5" text-anchor="end" class="lang-pct">12.4%</text>
+  <text x="409" y="164.5" text-anchor="end" class="lang-bytes">2.38 MB</text>
+  <circle cx="30" cy="182.5" r="3.4" fill="#2DD4BF"/>
+  <text x="42" y="186" class="lang-name">JavaScript</text>
+  <rect x="138" y="179.5" width="140" height="6" rx="3" fill="#161F2C"/>
+  <rect x="138" y="179.5" width="3.59" height="6" rx="3" fill="#2DD4BF"/>
+  <text x="338" y="186" text-anchor="end" class="lang-pct">2.6%</text>
+  <text x="409" y="186" text-anchor="end" class="lang-bytes">503 KB</text>
+  <circle cx="30" cy="204" r="3.4" fill="#64748B"/>
+  <text x="42" y="207.5" class="lang-name">Other</text>
+  <rect x="138" y="201" width="140" height="6" rx="3" fill="#161F2C"/>
+  <rect x="138" y="201" width="3" height="6" rx="3" fill="#64748B"/>
+  <text x="338" y="207.5" text-anchor="end" class="lang-pct">1.3%</text>
+  <text x="409" y="207.5" text-anchor="end" class="lang-bytes">253 KB</text>
+  <line x1="24" y1="222" x2="409" y2="222" stroke="#1B2635" stroke-width="1"/>
+  <text x="24" y="240" class="stack-lbl">PRIMARY STACK</text>
+  <text x="409" y="240" text-anchor="end" class="stack-val">Go 17 · TS 6 · Rust 5 · C++ 2 · Py 2</text>
+  <text x="441" y="56" class="panel-hdr">12-WEEK CADENCE</text>
+  <text x="826" y="56" text-anchor="end" class="panel-meta">PEAK 94/WK · AVG 24.8/WK</text>
+  <rect x="441" y="67" width="385" height="92" rx="6" fill="#111822" stroke="#233042" stroke-width="1"/>
+  <line x1="468" y1="81" x2="812" y2="81" stroke="#1B2635" stroke-width="1" stroke-dasharray="2 3"/>
+  <text x="462" y="84" text-anchor="end" class="axis-txt">100</text>
+  <line x1="468" y1="111" x2="812" y2="111" stroke="#1B2635" stroke-width="1" stroke-dasharray="2 3"/>
+  <text x="462" y="114" text-anchor="end" class="axis-txt">50</text>
+  <line x1="468" y1="141" x2="812" y2="141" stroke="#1B2635" stroke-width="1" stroke-dasharray="2 3"/>
+  <text x="462" y="144" text-anchor="end" class="axis-txt">0</text>
+  <rect x="465" y="139" width="14" height="2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="495" y="139" width="14" height="2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="525" y="106.8" width="14" height="34.2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="555" y="117" width="14" height="24" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="585" y="118.8" width="14" height="22.2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="645" y="139" width="14" height="2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="735" y="103.2" width="14" height="37.8" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="765" y="139" width="14" height="2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="795" y="84.6" width="14" height="56.4" rx="2" fill="#34D399" fill-opacity="0.28"/>
+  <polygon points="472,141 472,139.8 502,140.4 532,106.8 562,117 592,118.8 622,141 652,140.4 682,141 712,141 742,103.2 772,139.8 802,84.6 802,141" fill="url(#cadenceAreaGrad)"/>
+  <polyline points="472,139.8 502,140.4 532,106.8 562,117 592,118.8 622,141 652,140.4 682,141 712,141 742,103.2 772,139.8 802,84.6" fill="none" stroke="#38BDF8" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="472" cy="139.8" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="502" cy="140.4" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="532" cy="106.8" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="562" cy="117" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="592" cy="118.8" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="622" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="652" cy="140.4" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="682" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="712" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="742" cy="103.2" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="772" cy="139.8" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
+  <circle cx="802" cy="84.6" r="6.5" fill="#34D399" class="pulse-halo"/>
+  <circle cx="802" cy="84.6" r="3" fill="#34D399"/>
+  <text x="472" y="153" text-anchor="start" class="axis-txt">12W AGO</text>
+  <text x="637" y="153" text-anchor="middle" class="axis-txt">6W AGO</text>
+  <text x="802" y="153" text-anchor="end" class="axis-txt">CURRENT</text>
+  <rect x="441" y="168" width="188" height="35" rx="5" fill="#111822" stroke="#233042" stroke-width="1"/>
+  <rect x="442" y="175" width="3" height="21" rx="1.5" fill="#34D399"/>
+  <text x="453" y="189" class="kpi-lbl">MERGED PRS</text>
+  <text x="617" y="190.5" text-anchor="end" class="kpi-val" fill="#34D399">11</text>
+  <rect x="638" y="168" width="188" height="35" rx="5" fill="#111822" stroke="#233042" stroke-width="1"/>
+  <rect x="639" y="175" width="3" height="21" rx="1.5" fill="#E07A47"/>
+  <text x="650" y="189" class="kpi-lbl">GH RELEASES</text>
+  <text x="814" y="190.5" text-anchor="end" class="kpi-val" fill="#E07A47">39</text>
+  <rect x="441" y="211" width="188" height="35" rx="5" fill="#111822" stroke="#233042" stroke-width="1"/>
+  <rect x="442" y="218" width="3" height="21" rx="1.5" fill="#38BDF8"/>
+  <text x="453" y="232" class="kpi-lbl">TOTAL STARS</text>
+  <text x="617" y="233.5" text-anchor="end" class="kpi-val" fill="#38BDF8">3</text>
+  <rect x="638" y="211" width="188" height="35" rx="5" fill="#111822" stroke="#233042" stroke-width="1"/>
+  <rect x="639" y="218" width="3" height="21" rx="1.5" fill="#818CF8"/>
+  <text x="650" y="232" class="kpi-lbl">ACTIVE (90D)</text>
+  <text x="814" y="233.5" text-anchor="end" class="kpi-val" fill="#818CF8">21</text>
+</svg>
