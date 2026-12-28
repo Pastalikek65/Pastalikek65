@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="260" viewBox="0 0 850 260" role="img" aria-labelledby="title desc">
   <title id="title">Pastalikek65 — Engineering Telemetry</title>
-  <desc id="desc">Byte-weighted programming language distribution (19.2 MB across 32 non-fork public source repositories) and 12-week contribution cadence (peak 102/week, average 24.3/week) with 11 merged upstream PRs and 42 GitHub releases.</desc>
+  <desc id="desc">Byte-weighted programming language distribution (19.2 MB across 32 non-fork public source repositories) and 12-week contribution cadence (peak 102/week, average 27.2/week) with 11 merged upstream PRs and 43 GitHub releases.</desc>
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0E141B"/>
@@ -111,7 +111,7 @@
   <text x="24" y="240" class="stack-lbl">PRIMARY STACK</text>
   <text x="409" y="240" text-anchor="end" class="stack-val">Go 17 · TS 6 · Rust 5 · C++ 2 · Py 2</text>
   <text x="441" y="56" class="panel-hdr">12-WEEK CADENCE</text>
-  <text x="826" y="56" text-anchor="end" class="panel-meta">PEAK 102/WK · AVG 24.3/WK</text>
+  <text x="826" y="56" text-anchor="end" class="panel-meta">PEAK 102/WK · AVG 27.2/WK</text>
   <rect x="441" y="67" width="385" height="92" rx="6" fill="#111822" stroke="#233042" stroke-width="1"/>
   <line x1="468" y1="81" x2="812" y2="81" stroke="#1B2635" stroke-width="1" stroke-dasharray="2 3"/>
   <text x="462" y="84" text-anchor="end" class="axis-txt">120</text>
@@ -126,8 +126,9 @@
   <rect x="645" y="109.5" width="14" height="31.5" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
   <rect x="675" y="139" width="14" height="2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
   <rect x="705" y="90" width="14" height="51" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
-  <polygon points="472,141 472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,141 802,141" fill="url(#cadenceAreaGrad)"/>
-  <polyline points="472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,141" fill="none" stroke="#38BDF8" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="795" y="124" width="14" height="17" rx="2" fill="#34D399" fill-opacity="0.28"/>
+  <polygon points="472,141 472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,124 802,141" fill="url(#cadenceAreaGrad)"/>
+  <polyline points="472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,124" fill="none" stroke="#38BDF8" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="472" cy="121" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="502" cy="105" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="532" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
@@ -139,8 +140,8 @@
   <circle cx="712" cy="90" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="742" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="772" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
-  <circle cx="802" cy="141" r="6.5" fill="#34D399" class="pulse-halo"/>
-  <circle cx="802" cy="141" r="3" fill="#34D399"/>
+  <circle cx="802" cy="124" r="6.5" fill="#34D399" class="pulse-halo"/>
+  <circle cx="802" cy="124" r="3" fill="#34D399"/>
   <text x="472" y="153" text-anchor="start" class="axis-txt">12W AGO</text>
   <text x="637" y="153" text-anchor="middle" class="axis-txt">6W AGO</text>
   <text x="802" y="153" text-anchor="end" class="axis-txt">CURRENT</text>
@@ -151,7 +152,7 @@
   <rect x="638" y="168" width="188" height="35" rx="5" fill="#111822" stroke="#233042" stroke-width="1"/>
   <rect x="639" y="175" width="3" height="21" rx="1.5" fill="#E07A47"/>
   <text x="650" y="189" class="kpi-lbl">GH RELEASES</text>
-  <text x="814" y="190.5" text-anchor="end" class="kpi-val" fill="#E07A47">42</text>
+  <text x="814" y="190.5" text-anchor="end" class="kpi-val" fill="#E07A47">43</text>
   <rect x="441" y="211" width="188" height="35" rx="5" fill="#111822" stroke="#233042" stroke-width="1"/>
   <rect x="442" y="218" width="3" height="21" rx="1.5" fill="#38BDF8"/>
   <text x="453" y="232" class="kpi-lbl">TOTAL STARS</text>
@@ -159,5 +160,5 @@
   <rect x="638" y="211" width="188" height="35" rx="5" fill="#111822" stroke="#233042" stroke-width="1"/>
   <rect x="639" y="218" width="3" height="21" rx="1.5" fill="#818CF8"/>
   <text x="650" y="232" class="kpi-lbl">ACTIVE (90D)</text>
-  <text x="814" y="233.5" text-anchor="end" class="kpi-val" fill="#818CF8">25</text>
+  <text x="814" y="233.5" text-anchor="end" class="kpi-val" fill="#818CF8">27</text>
 </svg>

@@ -74,7 +74,7 @@ Drop-in native replacements for Python standard-ecosystem parsers built with `ab
 
 <!-- START:telemetry-summary -->
 <p align="center">
-  <sub><strong>32</strong> active source repos · <strong>712</strong> contributions (1y) · <strong>11</strong> merged upstream PRs · <strong>42</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-08</code></sub>
+  <sub><strong>32</strong> active source repos · <strong>746</strong> contributions (1y) · <strong>11</strong> merged upstream PRs · <strong>43</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-28</code></sub>
 </p>
 <!-- END:telemetry-summary -->
 
@@ -128,34 +128,34 @@ See all [external pull requests](https://github.com/search?q=author%3APastalikek
 <!-- START:repo-index -->
 | Repository | Stack | Description | Release / Stars | Updated |
 | :--- | :---: | :--- | :---: | :---: |
-| [**file-organizer-cli**](https://github.com/Pastalikek65/file-organizer-cli) | `TypeScript` | A professional Node.js CLI that analyzes files by type, date and size, then moves/copies them into automatically categorized fo… | `file-organizer-cli-v1.1.1` · ★ 1 | `2026-12-08` |
+| [**file-organizer-cli**](https://github.com/Pastalikek65/file-organizer-cli) | `TypeScript` | A professional Node.js CLI that analyzes files by type, date and size, then moves/copies them into automatically categorized fo… | `file-organizer-cli-v1.1.2` · ★ 1 | `2026-12-28` |
 | [**mae**](https://github.com/Pastalikek65/mae) | `C++` | Mock API Engine — single-binary, dependency-free REST mock server (C++17, epoll, SQLite, JSON/YAML config, hot-reload) | `v0.1.0` · ★ 1 | `2026-12-08` |
 | [**termtunnel**](https://github.com/Pastalikek65/termtunnel) | `Go` | P2P TCP/HTTP tunnel over WebRTC with Noise E2E encryption — an ngrok alternative for Termux | `v0.1.0` · ★ 1 | `2026-12-08` |
+| [**gh-starview**](https://github.com/Pastalikek65/gh-starview) | `Go` | TUI for GitHub repo metrics — gh CLI extension with offline SQLite cache, Termux-friendly | `v1.0.0` | `2026-12-28` |
+| [**txs**](https://github.com/Pastalikek65/txs) | `Go` | Termux Station — single-binary TUI dashboard for Termux (github, jobs, db, sys, files) | `v1.0.0` | `2026-12-28` |
+| [**passman**](https://github.com/Pastalikek65/passman) | `Go` | Age-encrypted password manager for Termux — SQLite WAL, bubbletea TUI, 9M. | `v1.0.0` | `2026-12-28` |
+| [**glassbox**](https://github.com/Pastalikek65/glassbox) | `TypeScript` | Local-first AI Agent & LLM reverse proxy with interactive in-flight breakpoints, prompt cache-busting X-ray, stdio MCP intercep… | `v1.0.0` | `2026-12-28` |
+| [**habit**](https://github.com/Pastalikek65/habit) | `Go` | TUI habit tracker for Termux — SQLite WAL, streaks, 6.8M, offline. | `v1.0.0` | `2026-12-28` |
+| [**sqlite-tui**](https://github.com/Pastalikek65/sqlite-tui) | `Go` | TUI viewer for SQLite — tables, rows, WAL size. No CGO, 8.5M, Termux-friendly. | `v1.0.1` | `2026-12-28` |
+| [**logcat-viewer**](https://github.com/Pastalikek65/logcat-viewer) | `Go` | TUI viewer for Android logcat — Termux, 4.9M, no CGO. | `v1.0.0` | `2026-12-28` |
+| [**dotman**](https://github.com/Pastalikek65/dotman) | `Go` | Dotfiles manager for Termux — git sync, TUI, 5M. | `v1.0.0` | `2026-12-28` |
+| [**edgewasm-runtime**](https://github.com/Pastalikek65/edgewasm-runtime) | `Rust` | Resource-bounded WebAssembly module runtime built in Rust with Wasmtime, isolation limits, and caching. | — | `2026-12-28` |
+| [**demoforge**](https://github.com/Pastalikek65/demoforge) | `TypeScript` | Record browser workflows, replay them, and create real video demos and step-by-step guides locally. No accounts or paid APIs. | `v1.0.0` | `2026-12-28` |
+| [**termuxkit**](https://github.com/Pastalikek65/termuxkit) | `Go` | Shared plumbing for the Termux tools: XDG paths, safe SQLite opens, token-leak guards, build-derived versions and a list model… | `v0.1.0` | `2026-12-28` |
 | [**phoneoxide**](https://github.com/Pastalikek65/phoneoxide) | `Rust` | Fast, low-memory, zero-ReDoS phone number parser, validator & formatter in Rust (PyO3) — drop-in accelerator for Python's phone… | `v0.1.0` | `2026-12-08` |
 | [**icaloxide**](https://github.com/Pastalikek65/icaloxide) | `Rust` | Fast, low-memory RFC 5545 iCalendar parser, writer & O(1) RRULE engine in Rust (PyO3) — drop-in replacement for Python's icalen… | `v0.10.0` | `2026-12-08` |
-| [**glassbox**](https://github.com/Pastalikek65/glassbox) | `TypeScript` | Local-first AI Agent & LLM reverse proxy with interactive in-flight breakpoints, prompt cache-busting X-ray, stdio MCP intercep… | `v1.0.0` | `2026-12-08` |
 | [**gotorrent**](https://github.com/Pastalikek65/gotorrent) | `Go` | BitTorrent client written from scratch in Go — bencode, HTTP tracker (with BEP 12 failover), peer wire protocol, verified piece… | — | `2026-12-08` |
 | [**agentwall**](https://github.com/Pastalikek65/agentwall) | `Rust` | Local-first AI coding agent & MCP security firewall, policy engine, zero-ReDoS redactor, OS sandbox wrapper & SHA-256 audit tra… | `v0.1.0` | `2026-12-07` |
 | [**dateoxide**](https://github.com/Pastalikek65/dateoxide) | `Rust` | Fast, low-memory multilingual natural-language date parser in Rust (PyO3) — drop-in accelerator for Python's dateparser across… | `v0.7.1` | `2026-12-07` |
 | [**goredis**](https://github.com/Pastalikek65/goredis) | `Go` | Zero-dependency Redis-compatible server & embeddable Go library (pkg/goredis) — RESP2/RESP3, Multi-DB, Streams, ACL, Pub/Sub, R… | `v2.0.1` | `2026-12-07` |
 | [**zeminrisk**](https://github.com/Pastalikek65/zeminrisk) | `Python` | Real-time seismic hazard, ShakeMap & GeoAI disaster response platform — Rust GMPE/MVT engine, FastAPI/GeoParquet, Sentinel-1A I… | `v0.1.0` | `2026-12-07` |
 | [**arelbot**](https://github.com/Pastalikek65/arelbot) | `Python` | A modular, production-oriented AI Telegram super bot with media, productivity, group tools, quotes, stickers, games and typed p… | — | `2026-11-26` |
-| [**passman**](https://github.com/Pastalikek65/passman) | `Go` | Age-encrypted password manager for Termux — SQLite WAL, bubbletea TUI, 9M. | `v1.0.0` | `2026-11-19` |
-| [**txs**](https://github.com/Pastalikek65/txs) | `Go` | Termux Station — single-binary TUI dashboard for Termux (github, jobs, db, sys, files) | `v1.0.0` | `2026-11-19` |
-| [**habit**](https://github.com/Pastalikek65/habit) | `Go` | TUI habit tracker for Termux — SQLite WAL, streaks, 6.8M, offline. | `v1.0.0` | `2026-11-19` |
-| [**sqlite-tui**](https://github.com/Pastalikek65/sqlite-tui) | `Go` | TUI viewer for SQLite — tables, rows, WAL size. No CGO, 8.5M, Termux-friendly. | `v1.0.1` | `2026-11-19` |
-| [**dotman**](https://github.com/Pastalikek65/dotman) | `Go` | Dotfiles manager for Termux — git sync, TUI, 5M. | `v1.0.0` | `2026-11-19` |
-| [**gh-starview**](https://github.com/Pastalikek65/gh-starview) | `Go` | TUI for GitHub repo metrics — gh CLI extension with offline SQLite cache, Termux-friendly | `v1.0.0` | `2026-11-17` |
 | [**bugpack**](https://github.com/Pastalikek65/bugpack) | `TypeScript` | Inspect and redact HAR, logs and screenshots locally, then share a reviewed bug report ZIP. No uploads or accounts. | `v1.0.0` | `2026-10-20` |
 | [**gitguard-core**](https://github.com/Pastalikek65/gitguard-core) | `Go` | Zero-dependency secret scanner in Go detecting API keys, tokens, and private keys across working trees, git history, and pre-co… | — | `2026-10-20` |
 | [**archivebridge**](https://github.com/Pastalikek65/archivebridge) | `Go` | Preserve original photos, sidecars, dates and album relationships from multipart Google Photos Takeout exports. Local Windows/L… | `v1.0.0` | `2026-10-09` |
 | [**docdiff-studio**](https://github.com/Pastalikek65/docdiff-studio) | `TypeScript` | Compare PDF revisions locally with text changes, visual differences and self-contained reports. No uploads or account required. | `v1.0.0` | `2026-10-09` |
 | [**rehearse**](https://github.com/Pastalikek65/rehearse) | `Go` | Rehearse self-hosted upgrades from backups, compare retained data, and verify clean old-version recovery. Local Go CLI. | `v1.0.0` | `2026-10-09` |
-| [**demoforge**](https://github.com/Pastalikek65/demoforge) | `TypeScript` | Record browser workflows, replay them, and create real video demos and step-by-step guides locally. No accounts or paid APIs. | `v1.0.0` | `2026-10-08` |
-| [**termuxkit**](https://github.com/Pastalikek65/termuxkit) | `Go` | Shared plumbing for the Termux tools: XDG paths, safe SQLite opens, token-leak guards, build-derived versions and a list model… | `v0.1.0` | `2026-09-25` |
-| [**logcat-viewer**](https://github.com/Pastalikek65/logcat-viewer) | `Go` | TUI viewer for Android logcat — Termux, 4.9M, no CGO. | `v1.0.0` | `2026-09-06` |
 | [**docforge**](https://github.com/Pastalikek65/docforge) | `Go` | Single-binary markdown docs server: GFM rendering, auto sidebar, client-side search, live reload over WebSockets | — | `2026-08-17` |
-| [**edgewasm-runtime**](https://github.com/Pastalikek65/edgewasm-runtime) | `Rust` | Resource-bounded WebAssembly module runtime built in Rust with Wasmtime, isolation limits, and caching. | — | `2026-08-13` |
 | [**sqlite-backups**](https://github.com/Pastalikek65/sqlite-backups) | `Go` | Consistent hot-backups of live SQLite databases: official Online Backup API, LZ4/gzip compression, cron + retention, local/S3 s… | — | `2026-08-12` |
 | [**cronping**](https://github.com/Pastalikek65/cronping) | `Go` | Tiny low-memory cron daemon for Linux that pushes Telegram/Discord/ntfy/generic webhook alerts when a scheduled job fails, with… | `v1.0.0` | `2026-08-12` |
 | [**memforge**](https://github.com/Pastalikek65/memforge) | `C++` | Process memory analysis, ELF symbol resolution, and memory-hygiene toolkit for Linux (x86-64 / AArch64, C++20). | `v0.4.0` | `2026-08-09` |
@@ -179,6 +179,6 @@ See all [external pull requests](https://github.com/search?q=author%3APastalikek
 
 <!-- START:footer -->
 <p align="center">
-  <sub>Autonomously rendered by <a href="cmd/profilegen"><code>cmd/profilegen</code></a> (zero-dependency Go) via <a href=".github/workflows/update-profile.yml">GitHub Actions</a> · Data revision: <code>2026-12-08</code> · SVGs validated with <code>encoding/xml</code></sub>
+  <sub>Autonomously rendered by <a href="cmd/profilegen"><code>cmd/profilegen</code></a> (zero-dependency Go) via <a href=".github/workflows/update-profile.yml">GitHub Actions</a> · Data revision: <code>2026-12-28</code> · SVGs validated with <code>encoding/xml</code></sub>
 </p>
 <!-- END:footer -->
