@@ -131,8 +131,8 @@ See all [external pull requests](https://github.com/search?q=author%3APastalikek
 | [**file-organizer-cli**](https://github.com/Pastalikek65/file-organizer-cli) | `TypeScript` | A professional Node.js CLI that analyzes files by type, date and size, then moves/copies them into automatically categorized fo… | `file-organizer-cli-v1.1.2` · ★ 1 | `2026-12-28` |
 | [**mae**](https://github.com/Pastalikek65/mae) | `C++` | Mock API Engine — single-binary, dependency-free REST mock server (C++17, epoll, SQLite, JSON/YAML config, hot-reload) | `v0.1.0` · ★ 1 | `2026-12-08` |
 | [**termtunnel**](https://github.com/Pastalikek65/termtunnel) | `Go` | P2P TCP/HTTP tunnel over WebRTC with Noise E2E encryption — an ngrok alternative for Termux | `v0.1.0` · ★ 1 | `2026-12-08` |
+| [**gh-starview**](https://github.com/Pastalikek65/gh-starview) | `Go` | TUI for GitHub repo metrics — gh CLI extension with offline SQLite cache, Termux-friendly | `v1.0.0` | `2026-12-29` |
 | [**glassbox**](https://github.com/Pastalikek65/glassbox) | `TypeScript` | Local-first AI Agent & LLM reverse proxy with interactive in-flight breakpoints, prompt cache-busting X-ray, stdio MCP intercep… | `v1.0.0` | `2026-12-29` |
-| [**gh-starview**](https://github.com/Pastalikek65/gh-starview) | `Go` | TUI for GitHub repo metrics — gh CLI extension with offline SQLite cache, Termux-friendly | `v1.0.0` | `2026-12-28` |
 | [**txs**](https://github.com/Pastalikek65/txs) | `Go` | Termux Station — single-binary TUI dashboard for Termux (github, jobs, db, sys, files) | `v1.0.0` | `2026-12-28` |
 | [**passman**](https://github.com/Pastalikek65/passman) | `Go` | Age-encrypted password manager for Termux — SQLite WAL, bubbletea TUI, 9M. | `v1.0.0` | `2026-12-28` |
 | [**habit**](https://github.com/Pastalikek65/habit) | `Go` | TUI habit tracker for Termux — SQLite WAL, streaks, 6.8M, offline. | `v1.0.0` | `2026-12-28` |
