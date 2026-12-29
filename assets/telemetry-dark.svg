@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="260" viewBox="0 0 850 260" role="img" aria-labelledby="title desc">
   <title id="title">Pastalikek65 — Engineering Telemetry</title>
-  <desc id="desc">Byte-weighted programming language distribution (19.2 MB across 32 non-fork public source repositories) and 12-week contribution cadence (peak 102/week, average 27.2/week) with 11 merged upstream PRs and 43 GitHub releases.</desc>
+  <desc id="desc">Byte-weighted programming language distribution (19.2 MB across 32 non-fork public source repositories) and 12-week contribution cadence (peak 102/week, average 27.6/week) with 11 merged upstream PRs and 43 GitHub releases.</desc>
   <defs>
     <linearGradient id="bgGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0E141B"/>
@@ -64,41 +64,41 @@
   <text x="409" y="56" text-anchor="end" class="panel-meta">19.2 MB · 32 REPOS</text>
   <rect x="24" y="67" width="385" height="11" rx="4" fill="#161F2C"/>
   <g clip-path="url(#langBarClip)">
-    <rect x="24" y="67" width="182.82" height="11" fill="#D4A74A"/>
-    <rect x="208.32" y="67" width="77.58" height="11" fill="#E07A47"/>
-    <rect x="287.4" y="67" width="57.65" height="11" fill="#818CF8"/>
-    <rect x="346.55" y="67" width="46.23" height="11" fill="#38BDF8"/>
-    <rect x="394.28" y="67" width="8.26" height="11" fill="#2DD4BF"/>
+    <rect x="24" y="67" width="182.56" height="11" fill="#D4A74A"/>
+    <rect x="208.06" y="67" width="77.47" height="11" fill="#E07A47"/>
+    <rect x="287.03" y="67" width="58.1" height="11" fill="#818CF8"/>
+    <rect x="346.63" y="67" width="46.16" height="11" fill="#38BDF8"/>
+    <rect x="394.3" y="67" width="8.25" height="11" fill="#2DD4BF"/>
     <rect x="404.04" y="67" width="4.96" height="11" fill="#64748B"/>
   </g>
   <circle cx="30" cy="96.5" r="3.4" fill="#D4A74A"/>
   <text x="42" y="100" class="lang-name">Python</text>
   <rect x="138" y="93.5" width="140" height="6" rx="3" fill="#161F2C"/>
-  <rect x="138" y="93.5" width="67.03" height="6" rx="3" fill="#D4A74A"/>
-  <text x="338" y="100" text-anchor="end" class="lang-pct">47.9%</text>
+  <rect x="138" y="93.5" width="66.93" height="6" rx="3" fill="#D4A74A"/>
+  <text x="338" y="100" text-anchor="end" class="lang-pct">47.8%</text>
   <text x="409" y="100" text-anchor="end" class="lang-bytes">9.18 MB</text>
   <circle cx="30" cy="118" r="3.4" fill="#E07A47"/>
   <text x="42" y="121.5" class="lang-name">Rust</text>
   <rect x="138" y="115" width="140" height="6" rx="3" fill="#161F2C"/>
-  <rect x="138" y="115" width="28.75" height="6" rx="3" fill="#E07A47"/>
+  <rect x="138" y="115" width="28.71" height="6" rx="3" fill="#E07A47"/>
   <text x="338" y="121.5" text-anchor="end" class="lang-pct">20.5%</text>
   <text x="409" y="121.5" text-anchor="end" class="lang-bytes">3.94 MB</text>
   <circle cx="30" cy="139.5" r="3.4" fill="#818CF8"/>
   <text x="42" y="143" class="lang-name">TypeScript</text>
   <rect x="138" y="136.5" width="140" height="6" rx="3" fill="#161F2C"/>
-  <rect x="138" y="136.5" width="21.51" height="6" rx="3" fill="#818CF8"/>
-  <text x="338" y="143" text-anchor="end" class="lang-pct">15.4%</text>
-  <text x="409" y="143" text-anchor="end" class="lang-bytes">2.95 MB</text>
+  <rect x="138" y="136.5" width="21.67" height="6" rx="3" fill="#818CF8"/>
+  <text x="338" y="143" text-anchor="end" class="lang-pct">15.5%</text>
+  <text x="409" y="143" text-anchor="end" class="lang-bytes">2.97 MB</text>
   <circle cx="30" cy="161" r="3.4" fill="#38BDF8"/>
   <text x="42" y="164.5" class="lang-name">Go</text>
   <rect x="138" y="158" width="140" height="6" rx="3" fill="#161F2C"/>
-  <rect x="138" y="158" width="17.36" height="6" rx="3" fill="#38BDF8"/>
+  <rect x="138" y="158" width="17.33" height="6" rx="3" fill="#38BDF8"/>
   <text x="338" y="164.5" text-anchor="end" class="lang-pct">12.4%</text>
   <text x="409" y="164.5" text-anchor="end" class="lang-bytes">2.38 MB</text>
   <circle cx="30" cy="182.5" r="3.4" fill="#2DD4BF"/>
   <text x="42" y="186" class="lang-name">JavaScript</text>
   <rect x="138" y="179.5" width="140" height="6" rx="3" fill="#161F2C"/>
-  <rect x="138" y="179.5" width="3.55" height="6" rx="3" fill="#2DD4BF"/>
+  <rect x="138" y="179.5" width="3.54" height="6" rx="3" fill="#2DD4BF"/>
   <text x="338" y="186" text-anchor="end" class="lang-pct">2.5%</text>
   <text x="409" y="186" text-anchor="end" class="lang-bytes">498 KB</text>
   <circle cx="30" cy="204" r="3.4" fill="#64748B"/>
@@ -111,7 +111,7 @@
   <text x="24" y="240" class="stack-lbl">PRIMARY STACK</text>
   <text x="409" y="240" text-anchor="end" class="stack-val">Go 17 · TS 6 · Rust 5 · C++ 2 · Py 2</text>
   <text x="441" y="56" class="panel-hdr">12-WEEK CADENCE</text>
-  <text x="826" y="56" text-anchor="end" class="panel-meta">PEAK 102/WK · AVG 27.2/WK</text>
+  <text x="826" y="56" text-anchor="end" class="panel-meta">PEAK 102/WK · AVG 27.6/WK</text>
   <rect x="441" y="67" width="385" height="92" rx="6" fill="#111822" stroke="#233042" stroke-width="1"/>
   <line x1="468" y1="81" x2="812" y2="81" stroke="#1B2635" stroke-width="1" stroke-dasharray="2 3"/>
   <text x="462" y="84" text-anchor="end" class="axis-txt">120</text>
@@ -126,9 +126,9 @@
   <rect x="645" y="109.5" width="14" height="31.5" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
   <rect x="675" y="139" width="14" height="2" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
   <rect x="705" y="90" width="14" height="51" rx="2" fill="#38BDF8" fill-opacity="0.18"/>
-  <rect x="795" y="124" width="14" height="17" rx="2" fill="#34D399" fill-opacity="0.28"/>
-  <polygon points="472,141 472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,124 802,141" fill="url(#cadenceAreaGrad)"/>
-  <polyline points="472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,124" fill="none" stroke="#38BDF8" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="795" y="121.5" width="14" height="19.5" rx="2" fill="#34D399" fill-opacity="0.28"/>
+  <polygon points="472,141 472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,121.5 802,141" fill="url(#cadenceAreaGrad)"/>
+  <polyline points="472,121 502,105 532,141 562,135.5 592,140 622,141 652,109.5 682,140 712,90 742,141 772,141 802,121.5" fill="none" stroke="#38BDF8" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="472" cy="121" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="502" cy="105" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="532" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
@@ -140,8 +140,8 @@
   <circle cx="712" cy="90" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="742" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
   <circle cx="772" cy="141" r="2.2" fill="#111822" stroke="#38BDF8" stroke-width="1.5"/>
-  <circle cx="802" cy="124" r="6.5" fill="#34D399" class="pulse-halo"/>
-  <circle cx="802" cy="124" r="3" fill="#34D399"/>
+  <circle cx="802" cy="121.5" r="6.5" fill="#34D399" class="pulse-halo"/>
+  <circle cx="802" cy="121.5" r="3" fill="#34D399"/>
   <text x="472" y="153" text-anchor="start" class="axis-txt">12W AGO</text>
   <text x="637" y="153" text-anchor="middle" class="axis-txt">6W AGO</text>
   <text x="802" y="153" text-anchor="end" class="axis-txt">CURRENT</text>

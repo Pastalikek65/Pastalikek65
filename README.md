@@ -74,7 +74,7 @@ Drop-in native replacements for Python standard-ecosystem parsers built with `ab
 
 <!-- START:telemetry-summary -->
 <p align="center">
-  <sub><strong>32</strong> active source repos · <strong>746</strong> contributions (1y) · <strong>11</strong> merged upstream PRs · <strong>43</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-28</code></sub>
+  <sub><strong>32</strong> active source repos · <strong>751</strong> contributions (1y) · <strong>11</strong> merged upstream PRs · <strong>43</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-29</code></sub>
 </p>
 <!-- END:telemetry-summary -->
 
@@ -131,10 +131,10 @@ See all [external pull requests](https://github.com/search?q=author%3APastalikek
 | [**file-organizer-cli**](https://github.com/Pastalikek65/file-organizer-cli) | `TypeScript` | A professional Node.js CLI that analyzes files by type, date and size, then moves/copies them into automatically categorized fo… | `file-organizer-cli-v1.1.2` · ★ 1 | `2026-12-28` |
 | [**mae**](https://github.com/Pastalikek65/mae) | `C++` | Mock API Engine — single-binary, dependency-free REST mock server (C++17, epoll, SQLite, JSON/YAML config, hot-reload) | `v0.1.0` · ★ 1 | `2026-12-08` |
 | [**termtunnel**](https://github.com/Pastalikek65/termtunnel) | `Go` | P2P TCP/HTTP tunnel over WebRTC with Noise E2E encryption — an ngrok alternative for Termux | `v0.1.0` · ★ 1 | `2026-12-08` |
+| [**glassbox**](https://github.com/Pastalikek65/glassbox) | `TypeScript` | Local-first AI Agent & LLM reverse proxy with interactive in-flight breakpoints, prompt cache-busting X-ray, stdio MCP intercep… | `v1.0.0` | `2026-12-29` |
 | [**gh-starview**](https://github.com/Pastalikek65/gh-starview) | `Go` | TUI for GitHub repo metrics — gh CLI extension with offline SQLite cache, Termux-friendly | `v1.0.0` | `2026-12-28` |
 | [**txs**](https://github.com/Pastalikek65/txs) | `Go` | Termux Station — single-binary TUI dashboard for Termux (github, jobs, db, sys, files) | `v1.0.0` | `2026-12-28` |
 | [**passman**](https://github.com/Pastalikek65/passman) | `Go` | Age-encrypted password manager for Termux — SQLite WAL, bubbletea TUI, 9M. | `v1.0.0` | `2026-12-28` |
-| [**glassbox**](https://github.com/Pastalikek65/glassbox) | `TypeScript` | Local-first AI Agent & LLM reverse proxy with interactive in-flight breakpoints, prompt cache-busting X-ray, stdio MCP intercep… | `v1.0.0` | `2026-12-28` |
 | [**habit**](https://github.com/Pastalikek65/habit) | `Go` | TUI habit tracker for Termux — SQLite WAL, streaks, 6.8M, offline. | `v1.0.0` | `2026-12-28` |
 | [**sqlite-tui**](https://github.com/Pastalikek65/sqlite-tui) | `Go` | TUI viewer for SQLite — tables, rows, WAL size. No CGO, 8.5M, Termux-friendly. | `v1.0.1` | `2026-12-28` |
 | [**logcat-viewer**](https://github.com/Pastalikek65/logcat-viewer) | `Go` | TUI viewer for Android logcat — Termux, 4.9M, no CGO. | `v1.0.0` | `2026-12-28` |
@@ -179,6 +179,6 @@ See all [external pull requests](https://github.com/search?q=author%3APastalikek
 
 <!-- START:footer -->
 <p align="center">
-  <sub>Autonomously rendered by <a href="cmd/profilegen"><code>cmd/profilegen</code></a> (zero-dependency Go) via <a href=".github/workflows/update-profile.yml">GitHub Actions</a> · Data revision: <code>2026-12-28</code> · SVGs validated with <code>encoding/xml</code></sub>
+  <sub>Autonomously rendered by <a href="cmd/profilegen"><code>cmd/profilegen</code></a> (zero-dependency Go) via <a href=".github/workflows/update-profile.yml">GitHub Actions</a> · Data revision: <code>2026-12-29</code> · SVGs validated with <code>encoding/xml</code></sub>
 </p>
 <!-- END:footer -->
