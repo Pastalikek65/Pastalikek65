@@ -74,7 +74,7 @@ Drop-in native replacements for Python standard-ecosystem parsers built with `ab
 
 <!-- START:telemetry-summary -->
 <p align="center">
-  <sub><strong>32</strong> active source repos · <strong>751</strong> contributions (1y) · <strong>11</strong> merged upstream PRs · <strong>43</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-31</code></sub>
+  <sub><strong>32</strong> active source repos · <strong>752</strong> contributions (1y) · <strong>12</strong> merged upstream PRs · <strong>43</strong> GitHub releases · Primary stacks: Go (17), TypeScript (6), Rust (5), C++ (2) · Data rev <code>2026-12-31</code></sub>
 </p>
 <!-- END:telemetry-summary -->
 
@@ -88,6 +88,7 @@ Merged pull requests in external open-source repositories (automatically synced 
 | Repository | Pull Request | Merged |
 | :--- | :--- | :---: |
 | [**freeCodeCamp/freeCodeCamp**](https://github.com/freeCodeCamp/freeCodeCamp) | [#69530](https://github.com/freeCodeCamp/freeCodeCamp/pull/69530) — fix: improve wording in the keyboard and mouse lesson | `2026-08-13` |
+| [**caddyserver/caddy**](https://github.com/caddyserver/caddy) | [#8464](https://github.com/caddyserver/caddy/pull/8464) — map: expand placeholders in input_regexp outputs | `2026-12-31` |
 | [**rclone/rclone**](https://github.com/rclone/rclone) | [#9763](https://github.com/rclone/rclone/pull/9763) — config: redact env var config values in logs | `2026-08-13` |
 | [**caarlos0/env**](https://github.com/caarlos0/env) | [#431](https://github.com/caarlos0/env/pull/431) — fix: doubled word in godoc comment | `2026-09-04` |
 | [**caarlos0/env**](https://github.com/caarlos0/env) | [#432](https://github.com/caarlos0/env/pull/432) — docs: document that an empty env var falls back to envDefault | `2026-09-04` |
@@ -99,7 +100,7 @@ Merged pull requests in external open-source repositories (automatically synced 
 | [**alecthomas/participle**](https://github.com/alecthomas/participle) | [#465](https://github.com/alecthomas/participle/pull/465) — fix(ebnf): emit token references for parseable/custom productions so railroad diagrams render | `2026-10-02` |
 | [**alecthomas/participle**](https://github.com/alecthomas/participle) | [#463](https://github.com/alecthomas/participle/pull/463) — fix: include token type in unexpected token error messages | `2026-08-22` |
 
-<sub><strong>11</strong> merged upstream pull requests across <strong>5</strong> external repositories · <a href="https://github.com/search?q=author%3APastalikek65+type%3Apr+is%3Amerged+-user%3APastalikek65&type=pullrequests">Browse all merged upstream PRs</a></sub>
+<sub><strong>12</strong> merged upstream pull requests across <strong>6</strong> external repositories · <a href="https://github.com/search?q=author%3APastalikek65+type%3Apr+is%3Amerged+-user%3APastalikek65&type=pullrequests">Browse all merged upstream PRs</a></sub>
 <!-- END:upstream-prs -->
 
 **Notable open upstream PRs:** [`caddyserver/caddy#8464`](https://github.com/caddyserver/caddy/pull/8464) *(map: expand placeholders in `input_regexp` outputs)* · [`markedjs/marked#4287`](https://github.com/markedjs/marked/pull/4287) *(fix: avoid quadratic scans and stack overflow on nested emphasis)* · plus active submissions in `rclone/rclone`, `alecthomas/participle`, `alecthomas/kong`, and `caarlos0/env`.
@@ -131,13 +132,13 @@ See all [external pull requests](https://github.com/search?q=author%3APastalikek
 | [**file-organizer-cli**](https://github.com/Pastalikek65/file-organizer-cli) | `TypeScript` | A professional Node.js CLI that analyzes files by type, date and size, then moves/copies them into automatically categorized fo… | `file-organizer-cli-v1.1.2` · ★ 1 | `2026-12-28` |
 | [**mae**](https://github.com/Pastalikek65/mae) | `C++` | Mock API Engine — single-binary, dependency-free REST mock server (C++17, epoll, SQLite, JSON/YAML config, hot-reload) | `v0.1.0` · ★ 1 | `2026-12-08` |
 | [**termtunnel**](https://github.com/Pastalikek65/termtunnel) | `Go` | P2P TCP/HTTP tunnel over WebRTC with Noise E2E encryption — an ngrok alternative for Termux | `v0.1.0` · ★ 1 | `2026-12-08` |
+| [**txs**](https://github.com/Pastalikek65/txs) | `Go` | Termux Station — single-binary TUI dashboard for Termux (github, jobs, db, sys, files) | `v1.0.0` | `2026-12-31` |
+| [**habit**](https://github.com/Pastalikek65/habit) | `Go` | TUI habit tracker for Termux — SQLite WAL, streaks, 6.8M, offline. | `v1.0.0` | `2026-12-31` |
 | [**sqlite-tui**](https://github.com/Pastalikek65/sqlite-tui) | `Go` | TUI viewer for SQLite — tables, rows, WAL size. No CGO, 8.5M, Termux-friendly. | `v1.0.1` | `2026-12-31` |
 | [**dotman**](https://github.com/Pastalikek65/dotman) | `Go` | Dotfiles manager for Termux — git sync, TUI, 5M. | `v1.0.0` | `2026-12-31` |
 | [**gh-starview**](https://github.com/Pastalikek65/gh-starview) | `Go` | TUI for GitHub repo metrics — gh CLI extension with offline SQLite cache, Termux-friendly | `v1.0.0` | `2026-12-29` |
 | [**glassbox**](https://github.com/Pastalikek65/glassbox) | `TypeScript` | Local-first AI Agent & LLM reverse proxy with interactive in-flight breakpoints, prompt cache-busting X-ray, stdio MCP intercep… | `v1.0.0` | `2026-12-29` |
-| [**txs**](https://github.com/Pastalikek65/txs) | `Go` | Termux Station — single-binary TUI dashboard for Termux (github, jobs, db, sys, files) | `v1.0.0` | `2026-12-28` |
 | [**passman**](https://github.com/Pastalikek65/passman) | `Go` | Age-encrypted password manager for Termux — SQLite WAL, bubbletea TUI, 9M. | `v1.0.0` | `2026-12-28` |
-| [**habit**](https://github.com/Pastalikek65/habit) | `Go` | TUI habit tracker for Termux — SQLite WAL, streaks, 6.8M, offline. | `v1.0.0` | `2026-12-28` |
 | [**logcat-viewer**](https://github.com/Pastalikek65/logcat-viewer) | `Go` | TUI viewer for Android logcat — Termux, 4.9M, no CGO. | `v1.0.0` | `2026-12-28` |
 | [**edgewasm-runtime**](https://github.com/Pastalikek65/edgewasm-runtime) | `Rust` | Resource-bounded WebAssembly module runtime built in Rust with Wasmtime, isolation limits, and caching. | — | `2026-12-28` |
 | [**demoforge**](https://github.com/Pastalikek65/demoforge) | `TypeScript` | Record browser workflows, replay them, and create real video demos and step-by-step guides locally. No accounts or paid APIs. | `v1.0.0` | `2026-12-28` |
